@@ -1,1 +1,120 @@
+index.html
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anjali Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Personal Portfolio</h1>
+    </header>
+
+    <section class="about">
+        <img src="C:\Users\ARAVIND\OneDrive\Desktop\Kodbud\Personal-Portfolio-Website\profile.jpeg">
+        <div>
+            <h2>About Me</h2>
+            <p>
+                Hello! I am K. Anjali, a 4th-year Computer Science Engineering student.
+                I am interested in Web Development, Java Programming, and Artificial Intelligence.
+                I enjoy learning new technologies and building innovative projects.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <table>
+            <tr>
+                <th>Qualification</th>
+                <th>Institution</th>
+                <th>Year</th>
+            </tr>
+            <tr>
+                <td>B.Tech (CSE)</td>
+                <td>MRECW</td>
+                <td>2023-2027</td>
+            </tr>
+            <tr>
+                <td>Intermediate</td>
+                <td>Sri sai gayathri jr.college</td>
+                <td>2021-2023</td>
+            </tr>
+            <tr>
+                <td>SSC</td>
+                <td>TSMS</td>
+                <td>2021</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Java</li>
+            <li>Python</li>
+            <li>C Programming</li>
+            <li>SQL</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>CropSense</h3>
+            <p>
+                AI-based crop recommendation system using Machine Learning and weather prediction.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Medical Image Forgery Detection</h3>
+            <p>
+                Deep learning-based system for detecting manipulated medical images.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>
+                Personal portfolio created using HTML and CSS.
+            </p>
+        </div>
+
+    </section>
+
+    <section>
+        <h2>Contact Me</h2>
+
+        <form>
+
+            <label>Name</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Message</label>
+            <textarea rows="5" placeholder="Enter your message"></textarea>
+
+           <button type="button" onclick="alert('Your message has been sent successfully!')">
+    Send
+</button>
+
+        </form>
+
+    </section>
+
+    <footer>
+        <p>© 2026 K. Anjali | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
